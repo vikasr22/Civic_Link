@@ -1,0 +1,1338 @@
+03:34:12 PM INFO  [o.h.validator.internal.util.Version] <clinit> - HV000001: Hibernate Validator 8.0.1.Final
+03:34:12 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8372 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:34:12 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:34:12 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+03:34:12 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+03:34:15 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:34:15 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 58 ms. Found 0 JPA repository interfaces.
+03:34:18 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:34:18 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:34:18 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:34:18 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:34:18 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:34:18 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 5799 ms
+03:34:18 PM INFO  [o.h.jpa.internal.util.LogHelper] logPersistenceUnitInformation - HHH000204: Processing PersistenceUnitInfo [name: default]
+03:34:19 PM INFO  [org.hibernate.Version] logVersion - HHH000412: Hibernate ORM core version 6.5.3.Final
+03:34:19 PM INFO  [o.h.c.i.RegionFactoryInitiator] initiateService - HHH000026: Second-level cache disabled
+03:34:20 PM INFO  [o.s.o.j.p.SpringPersistenceUnitInfo] addTransformer - No LoadTimeWeaver setup: ignoring JPA class transformer
+03:34:20 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-1 - Starting...
+03:34:21 PM WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - SQL Error: 0, SQLState: 08S01
+03:34:21 PM ERROR [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+03:34:21 PM WARN  [o.h.e.j.e.i.JdbcEnvironmentInitiator] getJdbcEnvironmentUsingJdbcMetadata - HHH000342: Could not obtain connection to query metadata
+org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:292)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78)
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.locationbased.crimemapping.CrimeMappingApplication.main(CrimeMappingApplication.java:13)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61)
+	... 40 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+	... 53 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+	... 56 common frames omitted
+03:34:22 PM WARN  [org.hibernate.orm.deprecation] constructDialect - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+03:34:22 PM WARN  [org.hibernate.orm.deprecation] logSelectedDialect - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+03:34:23 PM INFO  [o.h.e.t.j.p.i.JtaPlatformInitiator] initiateService - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+03:34:23 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] buildNativeEntityManagerFactory - Initialized JPA EntityManagerFactory for persistence unit 'default'
+03:34:24 PM WARN  [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] openEntityManagerInViewInterceptor - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+03:34:24 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+03:34:27 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+03:34:27 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+03:34:27 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+03:34:27 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 18.491 seconds (process running for 25.04)
+03:34:27 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+03:46:16 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (1 addition, 0 deletions, 5 modifications)
+03:46:16 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+03:46:17 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] destroy - Closing JPA EntityManagerFactory for persistence unit 'default'
+03:46:18 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8372 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:46:18 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:46:19 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:46:19 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 25 ms. Found 0 JPA repository interfaces.
+03:46:20 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:46:20 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:46:20 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:46:20 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:46:20 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:46:20 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1926 ms
+03:46:20 PM INFO  [o.h.jpa.internal.util.LogHelper] logPersistenceUnitInformation - HHH000204: Processing PersistenceUnitInfo [name: default]
+03:46:20 PM INFO  [o.h.c.i.RegionFactoryInitiator] initiateService - HHH000026: Second-level cache disabled
+03:46:20 PM INFO  [o.s.o.j.p.SpringPersistenceUnitInfo] addTransformer - No LoadTimeWeaver setup: ignoring JPA class transformer
+03:46:20 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-2 - Starting...
+03:46:21 PM WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - SQL Error: 0, SQLState: 08S01
+03:46:21 PM ERROR [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+03:46:21 PM WARN  [o.h.e.j.e.i.JdbcEnvironmentInitiator] getJdbcEnvironmentUsingJdbcMetadata - HHH000342: Could not obtain connection to query metadata
+org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:292)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78)
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.locationbased.crimemapping.CrimeMappingApplication.main(CrimeMappingApplication.java:13)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61)
+	... 40 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+	... 53 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+	... 56 common frames omitted
+03:46:21 PM WARN  [org.hibernate.orm.deprecation] constructDialect - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+03:46:21 PM WARN  [org.hibernate.orm.deprecation] logSelectedDialect - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+03:46:21 PM INFO  [o.h.e.t.j.p.i.JtaPlatformInitiator] initiateService - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+03:46:21 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] buildNativeEntityManagerFactory - Initialized JPA EntityManagerFactory for persistence unit 'default'
+03:46:21 PM WARN  [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] openEntityManagerInViewInterceptor - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+03:46:21 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+03:46:21 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+03:46:21 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+03:46:21 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+03:46:21 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 3.847 seconds (process running for 739.381)
+03:46:21 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+03:46:21 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+03:46:24 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+03:46:24 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+03:46:24 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] destroy - Closing JPA EntityManagerFactory for persistence unit 'default'
+03:46:24 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8372 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:46:24 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:46:25 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:46:25 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+03:46:25 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:46:25 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:46:25 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:46:25 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:46:25 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:46:25 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1118 ms
+03:46:26 PM INFO  [o.h.jpa.internal.util.LogHelper] logPersistenceUnitInformation - HHH000204: Processing PersistenceUnitInfo [name: default]
+03:46:26 PM INFO  [o.h.c.i.RegionFactoryInitiator] initiateService - HHH000026: Second-level cache disabled
+03:46:26 PM INFO  [o.s.o.j.p.SpringPersistenceUnitInfo] addTransformer - No LoadTimeWeaver setup: ignoring JPA class transformer
+03:46:26 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-3 - Starting...
+03:46:27 PM WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - SQL Error: 0, SQLState: 08S01
+03:46:27 PM ERROR [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+03:46:27 PM WARN  [o.h.e.j.e.i.JdbcEnvironmentInitiator] getJdbcEnvironmentUsingJdbcMetadata - HHH000342: Could not obtain connection to query metadata
+org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:292)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78)
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.locationbased.crimemapping.CrimeMappingApplication.main(CrimeMappingApplication.java:13)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61)
+	... 40 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+	... 53 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+	... 56 common frames omitted
+03:46:27 PM WARN  [org.hibernate.orm.deprecation] constructDialect - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+03:46:27 PM WARN  [org.hibernate.orm.deprecation] logSelectedDialect - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+03:46:27 PM INFO  [o.h.e.t.j.p.i.JtaPlatformInitiator] initiateService - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+03:46:27 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] buildNativeEntityManagerFactory - Initialized JPA EntityManagerFactory for persistence unit 'default'
+03:46:27 PM WARN  [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] openEntityManagerInViewInterceptor - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+03:46:27 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+03:46:27 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+03:46:27 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+03:46:27 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+03:46:27 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 3.159 seconds (process running for 745.487)
+03:46:27 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+03:46:27 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+03:50:24 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+03:50:24 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+03:50:26 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] destroy - Closing JPA EntityManagerFactory for persistence unit 'default'
+03:50:26 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8372 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:50:26 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:50:27 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:50:27 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+03:50:27 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:50:27 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:50:27 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:50:27 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:50:27 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:50:27 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1446 ms
+03:50:27 PM INFO  [o.h.jpa.internal.util.LogHelper] logPersistenceUnitInformation - HHH000204: Processing PersistenceUnitInfo [name: default]
+03:50:27 PM INFO  [o.h.c.i.RegionFactoryInitiator] initiateService - HHH000026: Second-level cache disabled
+03:50:27 PM INFO  [o.s.o.j.p.SpringPersistenceUnitInfo] addTransformer - No LoadTimeWeaver setup: ignoring JPA class transformer
+03:50:27 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-4 - Starting...
+03:50:28 PM WARN  [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - SQL Error: 0, SQLState: 08S01
+03:50:28 PM ERROR [o.h.e.jdbc.spi.SqlExceptionHelper] logExceptions - Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+03:50:28 PM WARN  [o.h.e.j.e.i.JdbcEnvironmentInitiator] getJdbcEnvironmentUsingJdbcMetadata - HHH000342: Could not obtain connection to query metadata
+org.hibernate.exception.JDBCConnectionException: unable to obtain isolated JDBC connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:100)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:94)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:116)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:292)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:124)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:78)
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:221)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:189)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1431)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1502)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:75)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:409)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1853)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1802)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:205)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:954)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.locationbased.crimemapping.CrimeMappingApplication.main(CrimeMappingApplication.java:13)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:174)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:64)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815)
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:438)
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:241)
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:189)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:122)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:439)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61)
+	... 40 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:61)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:104)
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:149)
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:165)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:88)
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:120)
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:935)
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:805)
+	... 53 common frames omitted
+Caused by: java.net.ConnectException: Connection refused: no further information
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:672)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:153)
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:62)
+	... 56 common frames omitted
+03:50:28 PM WARN  [org.hibernate.orm.deprecation] constructDialect - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+03:50:28 PM WARN  [org.hibernate.orm.deprecation] logSelectedDialect - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+03:50:28 PM INFO  [o.h.e.t.j.p.i.JtaPlatformInitiator] initiateService - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+03:50:28 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] buildNativeEntityManagerFactory - Initialized JPA EntityManagerFactory for persistence unit 'default'
+03:50:29 PM WARN  [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] openEntityManagerInViewInterceptor - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+03:50:29 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+03:50:29 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+03:50:29 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+03:50:29 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+03:50:29 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 3.237 seconds (process running for 986.997)
+03:50:29 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+03:50:29 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+03:54:35 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 38 class path changes (0 additions, 22 deletions, 16 modifications)
+03:54:36 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+03:54:40 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] destroy - Closing JPA EntityManagerFactory for persistence unit 'default'
+03:54:40 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8372 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:54:40 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:54:41 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:54:41 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 3 ms. Found 0 JPA repository interfaces.
+03:54:41 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:54:41 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:54:41 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:54:41 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:54:41 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:54:41 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 559 ms
+03:54:41 PM INFO  [o.h.jpa.internal.util.LogHelper] logPersistenceUnitInformation - HHH000204: Processing PersistenceUnitInfo [name: default]
+03:54:41 PM INFO  [o.h.c.i.RegionFactoryInitiator] initiateService - HHH000026: Second-level cache disabled
+03:54:41 PM INFO  [o.s.o.j.p.SpringPersistenceUnitInfo] addTransformer - No LoadTimeWeaver setup: ignoring JPA class transformer
+03:54:41 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-5 - Starting...
+03:54:41 PM INFO  [com.zaxxer.hikari.pool.HikariPool] checkFailFast - HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@36887da7
+03:54:41 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-5 - Start completed.
+03:54:41 PM WARN  [org.hibernate.orm.deprecation] constructDialect - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+03:54:41 PM WARN  [org.hibernate.orm.deprecation] logSelectedDialect - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+03:54:41 PM INFO  [o.h.e.t.j.p.i.JtaPlatformInitiator] initiateService - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+03:54:41 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] buildNativeEntityManagerFactory - Initialized JPA EntityManagerFactory for persistence unit 'default'
+03:54:42 PM WARN  [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] openEntityManagerInViewInterceptor - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+03:54:42 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+03:54:42 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+03:54:42 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+03:54:42 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+03:54:42 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.841 seconds (process running for 1240.065)
+03:54:42 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+03:54:42 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+03:54:43 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 22 class path changes (22 additions, 0 deletions, 0 modifications)
+03:54:43 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+03:54:44 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] destroy - Closing JPA EntityManagerFactory for persistence unit 'default'
+03:54:44 PM INFO  [com.zaxxer.hikari.HikariDataSource] close - HikariPool-5 - Shutdown initiated...
+03:54:44 PM INFO  [com.zaxxer.hikari.HikariDataSource] close - HikariPool-5 - Shutdown completed.
+03:54:44 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8372 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:54:44 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:54:44 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:54:44 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+03:54:44 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:54:44 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:54:44 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:54:44 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:54:44 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:54:44 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 487 ms
+03:54:44 PM INFO  [o.h.jpa.internal.util.LogHelper] logPersistenceUnitInformation - HHH000204: Processing PersistenceUnitInfo [name: default]
+03:54:44 PM INFO  [o.h.c.i.RegionFactoryInitiator] initiateService - HHH000026: Second-level cache disabled
+03:54:44 PM INFO  [o.s.o.j.p.SpringPersistenceUnitInfo] addTransformer - No LoadTimeWeaver setup: ignoring JPA class transformer
+03:54:44 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-6 - Starting...
+03:54:44 PM INFO  [com.zaxxer.hikari.pool.HikariPool] checkFailFast - HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4811f0fb
+03:54:44 PM INFO  [com.zaxxer.hikari.HikariDataSource] getConnection - HikariPool-6 - Start completed.
+03:54:44 PM WARN  [org.hibernate.orm.deprecation] constructDialect - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+03:54:44 PM WARN  [org.hibernate.orm.deprecation] logSelectedDialect - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+03:54:44 PM INFO  [o.h.e.t.j.p.i.JtaPlatformInitiator] initiateService - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+03:54:44 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] buildNativeEntityManagerFactory - Initialized JPA EntityManagerFactory for persistence unit 'default'
+03:54:44 PM WARN  [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration] openEntityManagerInViewInterceptor - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+03:54:44 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+03:54:45 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+03:54:45 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+03:54:45 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+03:54:45 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.004 seconds (process running for 1242.809)
+03:54:45 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+03:54:45 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+03:55:04 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+03:55:04 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+03:55:04 PM INFO  [o.s.o.j.LocalContainerEntityManagerFactoryBean] destroy - Closing JPA EntityManagerFactory for persistence unit 'default'
+03:55:04 PM INFO  [com.zaxxer.hikari.HikariDataSource] close - HikariPool-6 - Shutdown initiated...
+03:55:04 PM INFO  [com.zaxxer.hikari.HikariDataSource] close - HikariPool-6 - Shutdown completed.
+03:55:04 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8372 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:55:04 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:55:04 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:55:04 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 3 ms. Found 0 JPA repository interfaces.
+03:55:04 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:55:04 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:55:04 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:55:04 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:55:04 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:55:04 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 407 ms
+03:55:04 PM WARN  [o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext] refresh - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Failed to initialize dependency 'dataSourceScriptDatabaseInitializer' of LoadTimeWeaverAware bean 'entityManagerFactory': Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: Unsatisfied dependency expressed through method 'dataSourceScriptDatabaseInitializer' parameter 0: Error creating bean with name 'dataSource' defined in class path resource [org/springframework/boot/autoconfigure/jdbc/DataSourceConfiguration$Hikari.class]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception with message: Failed to determine a suitable driver class
+03:55:04 PM INFO  [o.a.catalina.core.StandardService] log - Stopping service [Tomcat]
+03:55:04 PM INFO  [o.s.b.a.l.ConditionEvaluationReportLogger] logMessage - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+03:55:04 PM ERROR [o.s.b.d.LoggingFailureAnalysisReporter] report - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+
+Reason: Failed to determine a suitable driver class
+
+
+Action:
+
+Consider the following:
+	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
+	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
+
+03:56:02 PM INFO  [o.h.validator.internal.util.Version] <clinit> - HV000001: Hibernate Validator 8.0.1.Final
+03:56:02 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 8656 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:56:02 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:56:02 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+03:56:02 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+03:56:04 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+03:56:04 PM INFO  [o.s.d.r.c.RepositoryConfigurationDelegate] registerRepositoriesIn - Finished Spring Data repository scanning in 79 ms. Found 0 JPA repository interfaces.
+03:56:05 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:56:06 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:56:06 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:56:06 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:56:06 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:56:06 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 3376 ms
+03:56:06 PM WARN  [o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext] refresh - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/autoconfigure/orm/jpa/HibernateJpaConfiguration.class]: Failed to initialize dependency 'dataSourceScriptDatabaseInitializer' of LoadTimeWeaverAware bean 'entityManagerFactory': Error creating bean with name 'dataSourceScriptDatabaseInitializer' defined in class path resource [org/springframework/boot/autoconfigure/sql/init/DataSourceInitializationConfiguration.class]: Unsatisfied dependency expressed through method 'dataSourceScriptDatabaseInitializer' parameter 0: Error creating bean with name 'dataSource' defined in class path resource [org/springframework/boot/autoconfigure/jdbc/DataSourceConfiguration$Hikari.class]: Failed to instantiate [com.zaxxer.hikari.HikariDataSource]: Factory method 'dataSource' threw exception with message: Failed to determine a suitable driver class
+03:56:06 PM INFO  [o.a.catalina.core.StandardService] log - Stopping service [Tomcat]
+03:56:06 PM INFO  [o.s.b.a.l.ConditionEvaluationReportLogger] logMessage - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+03:56:06 PM ERROR [o.s.b.d.LoggingFailureAnalysisReporter] report - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to configure a DataSource: 'url' attribute is not specified and no embedded datasource could be configured.
+
+Reason: Failed to determine a suitable driver class
+
+
+Action:
+
+Consider the following:
+	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
+	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
+
+03:59:04 PM INFO  [o.h.validator.internal.util.Version] <clinit> - HV000001: Hibernate Validator 8.0.1.Final
+03:59:04 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+03:59:04 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+03:59:04 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+03:59:04 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+03:59:06 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+03:59:06 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+03:59:06 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+03:59:06 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+03:59:06 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+03:59:06 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1943 ms
+03:59:06 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+03:59:07 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+03:59:07 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+03:59:07 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+03:59:07 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 4.154 seconds (process running for 5.829)
+03:59:07 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:00:02 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+04:00:02 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:00:03 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:00:03 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:00:04 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:00:04 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:00:04 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:00:04 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:00:05 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:00:05 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1912 ms
+04:00:05 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:00:05 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:00:05 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:00:05 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:00:05 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 2.583 seconds (process running for 63.836)
+04:00:05 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:00:05 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:00:40 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+04:00:40 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:00:40 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:00:40 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:00:41 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:00:41 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:00:41 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:00:41 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:00:41 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:00:41 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 913 ms
+04:00:41 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:00:42 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:00:42 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:00:42 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:00:42 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.318 seconds (process running for 100.453)
+04:00:42 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:00:42 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:01:21 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+04:01:21 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:01:21 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:01:21 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:01:22 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:01:22 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:01:22 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:01:22 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:01:22 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:01:22 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 532 ms
+04:01:22 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:01:22 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:01:22 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:01:22 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:01:22 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 0.805 seconds (process running for 141.085)
+04:01:22 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:01:22 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:03:23 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+04:03:23 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Initializing Servlet 'dispatcherServlet'
+04:03:23 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Completed initialization in 3 ms
+04:03:23 PM INFO  [c.l.c.controller.CrimeAreaController] getVideoUrls - getvideo invoked
+04:03:23 PM INFO  [c.l.c.service.FirebaseService] getVideoUrls - videoUrls: []
+04:03:23 PM ERROR [org.thymeleaf.TemplateEngine] process - [THYMELEAF][http-nio-8080-exec-3] Exception processing template "crime-mapping/videos": Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers
+org.thymeleaf.exceptions.TemplateInputException: Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers
+	at org.thymeleaf.engine.TemplateManager.resolveTemplate(TemplateManager.java:869)
+	at org.thymeleaf.engine.TemplateManager.parseAndProcess(TemplateManager.java:607)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1103)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1077)
+	at org.thymeleaf.spring6.view.ThymeleafView.renderFragment(ThymeleafView.java:372)
+	at org.thymeleaf.spring6.view.ThymeleafView.render(ThymeleafView.java:192)
+	at org.springframework.web.servlet.DispatcherServlet.render(DispatcherServlet.java:1432)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1168)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+04:03:23 PM ERROR [o.a.c.c.C.[.[.[.[dispatcherServlet]] log - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.thymeleaf.exceptions.TemplateInputException: Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers] with root cause
+org.thymeleaf.exceptions.TemplateInputException: Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers
+	at org.thymeleaf.engine.TemplateManager.resolveTemplate(TemplateManager.java:869)
+	at org.thymeleaf.engine.TemplateManager.parseAndProcess(TemplateManager.java:607)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1103)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1077)
+	at org.thymeleaf.spring6.view.ThymeleafView.renderFragment(ThymeleafView.java:372)
+	at org.thymeleaf.spring6.view.ThymeleafView.render(ThymeleafView.java:192)
+	at org.springframework.web.servlet.DispatcherServlet.render(DispatcherServlet.java:1432)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1168)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+04:03:43 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+04:03:43 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:03:43 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:03:43 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:03:44 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:03:44 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:03:44 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:03:44 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:03:44 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:03:44 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 441 ms
+04:03:44 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:03:44 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:03:44 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:03:44 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:03:44 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 0.768 seconds (process running for 283.005)
+04:03:44 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:03:44 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:04:01 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+04:04:01 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Initializing Servlet 'dispatcherServlet'
+04:04:01 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Completed initialization in 1 ms
+04:04:01 PM INFO  [c.l.c.controller.CrimeAreaController] getVideoUrls - getvideo invoked
+04:04:01 PM INFO  [c.l.c.service.FirebaseService] getVideoUrls - videoUrls: []
+04:04:01 PM ERROR [org.thymeleaf.TemplateEngine] process - [THYMELEAF][http-nio-8080-exec-3] Exception processing template "crime-mapping/videos": Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers
+org.thymeleaf.exceptions.TemplateInputException: Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers
+	at org.thymeleaf.engine.TemplateManager.resolveTemplate(TemplateManager.java:869)
+	at org.thymeleaf.engine.TemplateManager.parseAndProcess(TemplateManager.java:607)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1103)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1077)
+	at org.thymeleaf.spring6.view.ThymeleafView.renderFragment(ThymeleafView.java:372)
+	at org.thymeleaf.spring6.view.ThymeleafView.render(ThymeleafView.java:192)
+	at org.springframework.web.servlet.DispatcherServlet.render(DispatcherServlet.java:1432)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1168)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+04:04:01 PM ERROR [o.a.c.c.C.[.[.[.[dispatcherServlet]] log - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.thymeleaf.exceptions.TemplateInputException: Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers] with root cause
+org.thymeleaf.exceptions.TemplateInputException: Error resolving template [crime-mapping/videos], template might not exist or might not be accessible by any of the configured Template Resolvers
+	at org.thymeleaf.engine.TemplateManager.resolveTemplate(TemplateManager.java:869)
+	at org.thymeleaf.engine.TemplateManager.parseAndProcess(TemplateManager.java:607)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1103)
+	at org.thymeleaf.TemplateEngine.process(TemplateEngine.java:1077)
+	at org.thymeleaf.spring6.view.ThymeleafView.renderFragment(ThymeleafView.java:372)
+	at org.thymeleaf.spring6.view.ThymeleafView.render(ThymeleafView.java:192)
+	at org.springframework.web.servlet.DispatcherServlet.render(DispatcherServlet.java:1432)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1168)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+04:04:44 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+04:04:44 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:04:45 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:04:45 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:04:45 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:04:45 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:04:45 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:04:45 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:04:45 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:04:45 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 558 ms
+04:04:45 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:04:45 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:04:45 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:04:45 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:04:45 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 0.868 seconds (process running for 344.277)
+04:04:45 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:04:45 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:06:03 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+04:06:03 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Initializing Servlet 'dispatcherServlet'
+04:06:03 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Completed initialization in 1 ms
+04:06:03 PM INFO  [c.l.c.controller.CrimeAreaController] getVideoUrls - getvideo invoked
+04:06:03 PM INFO  [c.l.c.service.FirebaseService] getVideoUrls - videoUrls: []
+04:11:27 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 7 class path changes (0 additions, 0 deletions, 7 modifications)
+04:11:27 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:11:28 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:11:28 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:11:30 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:11:30 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:11:30 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:11:30 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:11:30 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:11:30 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1545 ms
+04:11:30 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:11:30 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:11:30 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:11:30 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:11:30 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 2.019 seconds (process running for 748.96)
+04:11:30 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:11:30 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:11:49 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+04:11:49 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Initializing Servlet 'dispatcherServlet'
+04:11:49 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Completed initialization in 2 ms
+04:11:49 PM ERROR [o.a.c.c.C.[.[.[.[dispatcherServlet]] log - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Handler dispatch failed: java.lang.Error: Unresolved compilation problem: 
+	The method getVideoUrls() is undefined for the type FirebaseService
+] with root cause
+java.lang.Error: Unresolved compilation problem: 
+	The method getVideoUrls() is undefined for the type FirebaseService
+
+	at com.locationbased.crimemapping.controller.CrimeAreaController.getVideoUrls(CrimeAreaController.java:225)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+04:12:30 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+04:12:30 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:12:30 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:12:30 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:12:32 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:12:32 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:12:32 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:12:32 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:12:32 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:12:32 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1565 ms
+04:12:32 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:12:33 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:12:33 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:12:33 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:12:33 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 2.87 seconds (process running for 812.003)
+04:12:33 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:12:33 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:12:48 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 7 class path changes (0 additions, 0 deletions, 7 modifications)
+04:12:48 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:12:49 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:12:49 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:12:50 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:12:50 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:12:50 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:12:50 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:12:50 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:12:50 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1363 ms
+04:12:51 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:12:51 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:12:51 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:12:51 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:12:51 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 2.117 seconds (process running for 829.535)
+04:12:51 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:12:51 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:13:16 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+04:13:16 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:13:16 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:13:16 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:13:16 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:13:16 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:13:16 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:13:16 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:13:16 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:13:16 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 330 ms
+04:13:16 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:13:17 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:13:17 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:13:17 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:13:17 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 0.622 seconds (process running for 855.501)
+04:13:17 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:13:17 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:13:30 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+04:13:30 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Initializing Servlet 'dispatcherServlet'
+04:13:30 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Completed initialization in 1 ms
+04:13:30 PM INFO  [c.l.c.controller.CrimeAreaController] getVideoUrls - getvideo invoked
+04:13:30 PM INFO  [c.l.c.service.FirebaseService] onDataChange - videosList: [{name="1000280913.mp4", email=ackannan67@gmail, url=com.google.firebase.storage.StorageMetadata@a93c53b}]
+04:17:19 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+04:17:20 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:17:29 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:17:29 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:17:33 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:17:33 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:17:33 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:17:33 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:17:33 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:17:33 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 3642 ms
+04:17:33 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:17:33 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:17:33 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:17:33 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:17:33 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 5.333 seconds (process running for 1112.148)
+04:17:33 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:17:33 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:20:06 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+04:20:06 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:20:07 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:20:07 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:20:08 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:20:08 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:20:08 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:20:08 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:20:08 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:20:08 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 990 ms
+04:20:08 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:20:08 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:20:08 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:20:08 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:20:08 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.372 seconds (process running for 1266.861)
+04:20:08 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:20:08 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:20:24 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 7 class path changes (0 additions, 0 deletions, 7 modifications)
+04:20:24 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:20:24 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:20:24 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:20:25 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:20:25 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:20:25 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:20:25 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:20:25 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:20:25 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 644 ms
+04:20:25 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:20:25 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:20:25 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:20:25 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:20:26 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.273 seconds (process running for 1284.414)
+04:20:26 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:20:26 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:21:09 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+04:21:09 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Initializing Servlet 'dispatcherServlet'
+04:21:09 PM INFO  [o.s.web.servlet.DispatcherServlet] initServletBean - Completed initialization in 2 ms
+04:21:09 PM INFO  [c.l.c.controller.CrimeAreaController] getCrimeVideos - getVideoUrls invoked
+04:48:45 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+04:48:47 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:49:03 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:49:03 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:49:06 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:49:06 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:49:06 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:49:06 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:49:06 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:49:06 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 2330 ms
+04:49:06 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:49:06 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:49:06 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:49:06 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:49:06 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 5.024 seconds (process running for 3005.28)
+04:49:06 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:49:06 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:49:08 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 19 class path changes (0 additions, 0 deletions, 19 modifications)
+04:49:08 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:49:08 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:49:08 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:49:09 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:49:09 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:49:09 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:49:09 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:49:09 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:49:09 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 560 ms
+04:49:09 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:49:09 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:49:09 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:49:09 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:49:09 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 0.865 seconds (process running for 3007.919)
+04:49:09 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:49:09 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+04:49:48 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 7 class path changes (0 additions, 0 deletions, 7 modifications)
+04:49:48 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+04:49:49 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+04:49:49 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+04:49:50 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+04:49:50 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+04:49:50 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+04:49:50 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+04:49:50 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+04:49:50 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 858 ms
+04:49:50 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+04:49:50 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+04:49:50 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+04:49:50 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+04:49:50 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.133 seconds (process running for 3048.919)
+04:49:50 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+04:49:50 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+05:00:54 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+05:00:54 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+05:01:01 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 3624 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+05:01:01 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+05:01:03 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+05:01:03 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+05:01:03 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+05:01:03 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+05:01:03 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+05:01:03 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1901 ms
+05:01:03 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+05:01:03 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+05:01:03 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+05:01:03 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+05:01:03 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 4.024 seconds (process running for 3722.201)
+05:01:03 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+05:01:03 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+05:05:50 PM INFO  [o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin] shutdown - Application shutdown requested.
+05:05:50 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+05:06:25 PM INFO  [o.h.validator.internal.util.Version] <clinit> - HV000001: Hibernate Validator 8.0.1.Final
+05:06:25 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 1664 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+05:06:25 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+05:06:25 PM INFO  [o.s.b.d.restart.ChangeableUrls] logTo - The Class-Path manifest attribute in C:\Users\gts\.m2\repository\io\grpc\grpc-alts\1.46.0\grpc-alts-1.46.0.jar referenced one or more files that do not exist: file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-auth-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-grpclb-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-protobuf-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-stub-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/protobuf-java-util-3.19.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/proto-google-common-protos-2.0.1.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/protobuf-java-3.19.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/conscrypt-openjdk-uber-2.5.1.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/google-auth-library-oauth2-http-1.4.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-netty-shaded-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-core-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-protobuf-lite-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-api-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/google-http-client-gson-1.41.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/google-http-client-1.41.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/opencensus-contrib-http-util-0.28.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/guava-31.0.1-android.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/google-auth-library-credentials-1.4.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/error_prone_annotations-2.10.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/jsr305-3.0.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/failureaccess-1.0.1.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/checker-qual-3.12.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/checker-compat-qual-2.5.5.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/j2objc-annotations-1.3.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/auto-value-annotations-1.8.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/perfmark-api-0.25.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/opencensus-api-0.28.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/grpc-context-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/gson-2.8.9.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/annotations-4.1.1.4.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/animal-sniffer-annotations-1.19.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/httpclient-4.5.13.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/httpcore-4.4.15.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/commons-logging-1.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-alts/1.46.0/commons-codec-1.11.jar
+05:06:25 PM INFO  [o.s.b.d.restart.ChangeableUrls] logTo - The Class-Path manifest attribute in C:\Users\gts\.m2\repository\io\grpc\grpc-netty-shaded\1.46.0\grpc-netty-shaded-1.46.0.jar referenced one or more files that do not exist: file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/grpc-core-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/grpc-api-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/guava-31.0.1-android.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/error_prone_annotations-2.10.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/perfmark-api-0.25.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/failureaccess-1.0.1.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/jsr305-3.0.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/checker-qual-3.12.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/checker-compat-qual-2.5.5.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/j2objc-annotations-1.3.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/gson-2.8.9.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/annotations-4.1.1.4.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/animal-sniffer-annotations-1.19.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-netty-shaded/1.46.0/grpc-context-1.46.0.jar
+05:06:25 PM INFO  [o.s.b.d.restart.ChangeableUrls] logTo - The Class-Path manifest attribute in C:\Users\gts\.m2\repository\io\grpc\grpc-xds\1.46.0\grpc-xds-1.46.0.jar referenced one or more files that do not exist: file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-services-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-alts-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/opencensus-proto-0.2.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-grpclb-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-protobuf-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-stub-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-netty-shaded-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-core-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-auth-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/protobuf-java-util-3.19.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/google-auth-library-oauth2-http-1.4.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/google-http-client-gson-1.41.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/gson-2.8.9.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/re2j-1.5.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/bcpkix-jdk15on-1.67.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/auto-value-annotations-1.9.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-protobuf-lite-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-api-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/google-http-client-1.41.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/opencensus-contrib-http-util-0.28.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/guava-31.0.1-android.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/jsr305-3.0.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/proto-google-common-protos-2.0.1.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/protobuf-java-3.19.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/error_prone_annotations-2.10.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/annotations-4.1.1.4.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/animal-sniffer-annotations-1.19.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/perfmark-api-0.25.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/google-auth-library-credentials-1.4.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/conscrypt-openjdk-uber-2.5.1.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/bcprov-jdk15on-1.67.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/j2objc-annotations-1.3.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/opencensus-api-0.28.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/grpc-context-1.46.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/failureaccess-1.0.1.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/checker-qual-3.12.0.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/checker-compat-qual-2.5.5.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/httpclient-4.5.13.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/httpcore-4.4.15.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/commons-logging-1.2.jar,file:/C:/Users/gts/.m2/repository/io/grpc/grpc-xds/1.46.0/commons-codec-1.11.jar
+05:06:25 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+05:06:25 PM INFO  [o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor] logTo - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+05:06:28 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+05:06:28 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+05:06:28 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+05:06:28 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+05:06:28 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+05:06:28 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 2394 ms
+05:06:28 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+05:06:29 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+05:06:29 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+05:06:29 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+05:06:29 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 4.723 seconds (process running for 6.997)
+05:06:29 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+05:10:43 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 7 class path changes (0 additions, 0 deletions, 7 modifications)
+05:10:43 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+05:10:43 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 1664 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+05:10:43 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+05:10:44 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+05:10:44 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+05:10:44 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+05:10:44 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+05:10:44 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+05:10:44 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 724 ms
+05:10:44 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+05:10:44 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+05:10:44 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+05:10:44 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+05:10:44 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.227 seconds (process running for 262.442)
+05:10:44 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+05:10:44 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+05:11:14 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+05:11:15 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+05:11:15 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 1664 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+05:11:15 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+05:11:15 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+05:11:15 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+05:11:15 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+05:11:15 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+05:11:15 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+05:11:15 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 381 ms
+05:11:15 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+05:11:16 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+05:11:16 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+05:11:16 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+05:11:16 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 0.669 seconds (process running for 293.68)
+05:11:16 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+05:11:16 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+05:17:23 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+05:17:24 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+05:17:30 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 1664 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+05:17:30 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+05:17:32 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+05:17:32 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+05:17:32 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+05:17:32 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+05:17:32 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+05:17:32 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 2553 ms
+05:17:33 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+05:17:33 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+05:17:33 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+05:17:33 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+05:17:33 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 3.797 seconds (process running for 671.199)
+05:17:33 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+05:17:33 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+05:18:10 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 6 class path changes (0 additions, 0 deletions, 6 modifications)
+05:18:10 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+05:18:11 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 1664 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+05:18:11 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+05:18:11 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+05:18:11 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+05:18:11 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+05:18:11 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+05:18:11 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+05:18:11 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 644 ms
+05:18:12 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+05:18:12 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+05:18:12 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+05:18:12 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+05:18:12 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 1.014 seconds (process running for 709.809)
+05:18:12 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+05:18:12 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+06:15:30 PM INFO  [o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] onApplicationEvent - Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+06:15:31 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]
+06:15:37 PM INFO  [c.l.c.CrimeMappingApplication] logStarting - Starting CrimeMappingApplication using Java 17.0.12 with PID 1664 (D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping\target\classes started by gts in D:\MohanWorkspace\MyProject\RealTimeCrimeMapping\crime-mapping)
+06:15:37 PM INFO  [c.l.c.CrimeMappingApplication] logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+06:15:39 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] initialize - Tomcat initialized with port 8080 (http)
+06:15:39 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Initializing ProtocolHandler ["http-nio-8080"]
+06:15:39 PM INFO  [o.a.catalina.core.StandardService] log - Starting service [Tomcat]
+06:15:39 PM INFO  [o.a.catalina.core.StandardEngine] log - Starting Servlet engine: [Apache Tomcat/10.1.33]
+06:15:39 PM INFO  [o.a.c.c.C.[Tomcat].[localhost].[/]] log - Initializing Spring embedded WebApplicationContext
+06:15:39 PM INFO  [o.s.b.w.s.c.ServletWebServerApplicationContext] prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 1993 ms
+06:15:39 PM INFO  [o.s.b.a.w.s.WelcomePageHandlerMapping] <init> - Adding welcome page template: index
+06:15:40 PM INFO  [o.s.b.d.a.OptionalLiveReloadServer] startServer - LiveReload server is running on port 35729
+06:15:40 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Starting ProtocolHandler ["http-nio-8080"]
+06:15:40 PM INFO  [o.s.b.w.e.tomcat.TomcatWebServer] start - Tomcat started on port 8080 (http) with context path '/'
+06:15:40 PM INFO  [c.l.c.CrimeMappingApplication] logStarted - Started CrimeMappingApplication in 3.421 seconds (process running for 4157.905)
+06:15:40 PM INFO  [o.s.b.d.a.ConditionEvaluationDeltaLoggingListener] onApplicationEvent - Condition evaluation unchanged
+06:15:40 PM INFO  [c.l.c.CrimeMappingApplication] main - Crime mapping app running.....
+06:15:45 PM INFO  [o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin] shutdown - Application shutdown requested.
+06:15:45 PM INFO  [o.a.coyote.http11.Http11NioProtocol] log - Stopping ProtocolHandler ["http-nio-8080"]

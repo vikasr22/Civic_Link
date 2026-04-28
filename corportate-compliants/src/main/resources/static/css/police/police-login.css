@@ -1,0 +1,122 @@
+body {
+    background-image: url('../../img/user-login-bg.jpg');
+    background-size: cover; /* Ensures the image covers the entire area */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    background-position: center; /* Centers the image */
+}
+
+.container {
+    width: 90%;
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.3); /* Transparent white background */
+    backdrop-filter: blur(10px); /* Apply blur effect */
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid rgb(128, 128, 128);
+    border-radius: 4px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Add transition for color and shadow */
+}
+
+input:focus {
+    outline: none; /* Removes default outline */
+    border-bottom: 2px solid #007bff; /* Change border color on focus */
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.5); /* Adds a shadow effect */
+    animation: pulse 0.5s; /* Add animation */
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05); /* Slightly enlarge */
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+input::selection {
+    background-color: gray; /* Gray background color */
+    color: white; /* Text color of the selection */
+}
+
+.btn-container {
+    text-align: center;
+}
+
+.button {
+    width: 60%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 18px;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+.register {
+    text-align: center; /* Center align the text */
+    margin-top: 20px; /* Space above the link */
+    font-weight: bold;
+}
+
+.register a {
+    text-decoration: none; /* Remove underline from the link */
+    color: #000; /* Black text color */
+    font-size: 16px; /* Font size */
+    transition: color 0.3s ease; /* Smooth transition for color */
+}
+
+.register a:hover {
+    color: #007bff; /* Blue text color on hover */
+    text-decoration: underline;
+}
+
+/* Error message styles */
+.error-message {
+    color: red; /* Red color for error messages */
+    font-size: 14px;
+    margin-top: 5px;
+    margin-left: 4px;
+    text-align: center;
+	font-weight: bold;
+}
+
+/* Error message styles */
+.success-message {
+    color: green; 
+    font-size: 14px;
+    margin-top: 5px;
+    margin-left: 4px;
+    text-align: center;
+	font-weight: bold;
+}

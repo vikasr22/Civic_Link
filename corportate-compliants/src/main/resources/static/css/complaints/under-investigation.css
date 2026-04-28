@@ -1,0 +1,128 @@
+/* General page styles */
+body {
+    background-color: #f9f9f9; /* Neutral light background */
+    color: #333; /* Dark text for contrast */
+}
+
+/* Navigation bar styles */
+nav {
+    background-color: #37474f; /* Charcoal gray for navbar */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #ffffff; /* White text */
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #263238; /* Darker gray on hover */
+    border-radius: 4px;
+    color: #ffd54f; /* Amber highlight */
+}
+
+/* Headings */
+h1, h2 {
+    text-align: center;
+    color: #37474f; /* Charcoal gray for headings */
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Table styles */
+.grid-container {
+    margin: 20px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for table */
+    background-color: #ffffff; /* White background */
+}
+
+thead {
+    background-color: #37474f; /* Charcoal gray */
+    color: #ffffff; /* White text */
+}
+
+thead th {
+    padding: 12px 15px;
+    text-align: center;
+    font-size: 14px;
+    text-transform: uppercase; /* Make headers bold and uppercase */
+}
+
+tbody td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0; /* Subtle row border */
+    color: #333; /* Darker text for readability */
+}
+
+tbody tr:hover {
+    background-color: #eceff1; /* Light gray row hover effect */
+    transition: background-color 0.2s ease;
+}
+
+/* Button styles */
+.closed-complaint-btn {
+    background-color: #42a5f5; /* Light blue */
+    color: white; /* White text */
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.closed-complaint-btn:hover {
+    background-color: #1e88e5; /* Darker blue on hover */
+    transform: translateY(-2px); /* Lift effect */
+    box-shadow: 0 4px 6px rgba(33, 150, 243, 0.3); /* Subtle shadow */
+}
+
+.closed-complaint-btn:active {
+    transform: translateY(1px); /* Push effect */
+    background-color: #1565c0; /* Deep blue on click */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    h1, h2 {
+        font-size: 20px;
+    }
+
+    nav ul li a {
+        font-size: 14px; /* Smaller font for links */
+    }
+}

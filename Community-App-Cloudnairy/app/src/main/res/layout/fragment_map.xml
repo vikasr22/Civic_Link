@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MapFragment">
+
+    <TextView
+        android:id="@+id/latStatus"
+        android:layout_width="153dp"
+        android:layout_height="30dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="52dp"
+        android:layout_marginTop="72dp"
+        android:paddingLeft="15dp"
+        android:text="@string/information_unavailable"
+        android:textSize="25sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/latStatus2"
+        android:layout_width="153dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="72dp"
+        android:layout_marginEnd="54dp"
+        android:text="Unavailable "
+        android:textSize="25sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/latStatus"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/lonStatus"
+        android:layout_width="153dp"
+        android:layout_height="35dp"
+        android:layout_marginLeft="52dp"
+        android:layout_marginTop="25dp"
+        android:paddingLeft="15dp"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/latStatus" />
+
+    <TextView
+        android:id="@+id/lonStatus2"
+        android:layout_width="153dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="54dp"
+        android:textSize="25sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/latStatus"
+        app:layout_constraintTop_toBottomOf="@+id/latStatus2" />
+
+    <TextView
+        android:id="@+id/altStatus"
+        android:layout_width="153dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="52dp"
+        android:layout_marginTop="25dp"
+        android:paddingLeft="15dp"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lonStatus" />
+
+    <TextView
+        android:id="@+id/altStatus2"
+        android:layout_width="153dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="54dp"
+        android:textSize="25sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/latStatus"
+        app:layout_constraintTop_toBottomOf="@+id/lonStatus2" />
+
+    <TextView
+        android:id="@+id/accStatus"
+        android:layout_width="153dp"
+        android:layout_height="35dp"
+        android:layout_marginLeft="52dp"
+        android:layout_marginTop="25dp"
+        android:paddingLeft="15dp"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/altStatus" />
+
+    <TextView
+        android:id="@+id/accStatus2"
+        android:layout_width="153dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="54dp"
+        android:textSize="25sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/latStatus"
+        app:layout_constraintTop_toBottomOf="@+id/altStatus2" />
+
+    <TextView
+        android:id="@+id/addStatus"
+        android:layout_width="153dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="52dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginEnd="206dp"
+        android:paddingLeft="15dp"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/accStatus" />
+
+    <TextView
+        android:id="@+id/addStatus2"
+        android:layout_width="314dp"
+        android:layout_height="168dp"
+        android:layout_marginLeft="52dp"
+        android:layout_marginEnd="60dp"
+        android:paddingLeft="15dp"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addStatus"
+        app:layout_constraintVertical_bias="0.243" />
+
+    <Button
+        android:id="@+id/complaintRegisterButton"
+        android:layout_width="227dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="161dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="162dp"
+        android:background="@color/bleedred"
+        android:text="Track-My-Location"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/addStatus2" />
+
+    <Button
+        android:id="@+id/button6"
+        android:layout_width="227dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="161dp"
+        android:layout_marginEnd="162dp"
+        android:background="@drawable/choosefile_button"
+        android:text="View Location On MAP"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/complaintRegisterButton"
+        app:layout_constraintVertical_bias="0.46" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Corporate Login</title>
+	<link rel="stylesheet" th:href="@{/css/reset.css}">
+	<link rel="stylesheet" th:href="@{/css/police/police-login.css}">
+</head>
+
+<body>
+	<div class="container">
+		<h1>Corporate Login</h1>
+		<div class="form-group">
+			<label for="email">Email:</label> <input type="email" id="email" required>
+		</div>
+
+		<div class="form-group">
+			<label for="password">Password:</label> <input type="password" id="password" required>
+		</div>
+
+		<div class="btn-container">
+			<button type="button" class="button" onclick="login()">Login</button>
+		</div>
+
+		<!-- Display error or success message -->
+		<div id="message" class="message"></div>
+	</div>
+
+	<script type="module">
+		// Import Firebase SDK
+		import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js';
+		import {getAuth, signInWithEmailAndPassword} from 'https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js';
+
+		// Firebase configuration
+		const firebaseConfig = {
+			
+			apiKey: "AIzaSyApJNBZGiS7dOd3AeZBzyHAGPDdzf__IPc",
+
+			  authDomain: "pathhole-14bc4.firebaseapp.com",
+
+			  databaseURL: "https://pathhole-14bc4-default-rtdb.firebaseio.com",
+
+			  projectId: "pathhole-14bc4",
+
+			  storageBucket: "pathhole-14bc4.firebasestorage.app",
+
+			  messagingSenderId: "168321781280",
+
+			  appId: "1:168321781280:web:dca1650cd7fb145cdf3645",
+
+			  measurementId: "G-DCHTBRZB5G"
+		  };
+
+
+
+
+		// Initialize Firebase
+		const app = initializeApp(firebaseConfig);
+		const auth = getAuth(app);
+
+		window.login = async function login() {
+			const email = document.getElementById("email").value;
+			const password = document.getElementById("password").value;
+			const messageElement = document.getElementById("message");
+
+			try {
+				const userCredential = await signInWithEmailAndPassword(auth, email, password);
+				const user = userCredential.user;
+				console.log(`user: ${user}`);
+
+				// Get Firebase ID token
+				const idToken = await user.getIdToken();
+				console.log(`idToken: ${idToken}`);
+
+				// Send ID token to the backend for verification
+				const response = await fetch('/crime-mapping/police-login', {
+					method: 'POST',
+					headers: {
+						'Content-Type': 'application/json',
+					},
+					body: JSON.stringify({token: idToken})
+				});
+
+				// Check if the response was successful (status code 2xx)
+				if (response.ok) {
+					// If the login is successful, redirect to the index page
+					window.location.href = "/crime-mapping/home";
+				} else {
+					// Handle error responses from the server
+					const result = await response.json();
+					messageElement.className = "error-message";
+					messageElement.textContent = result.message || "Login failed.";
+				}
+			} catch (error) {
+				messageElement.className = "error-message";
+				messageElement.textContent = error.message;
+			}
+		}
+	</script>
+</body>
+
+</html>

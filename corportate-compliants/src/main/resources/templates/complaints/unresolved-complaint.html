@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corporate-ComplaintDetails</title>
+<link rel="stylesheet" th:href="@{/css/reset.css}">
+<link rel="stylesheet"
+	th:href="@{/css/complaints/unresolved-complaint.css}">
+</head>
+<body>
+	<nav>
+		<ul>
+			<li><a th:href="@{/}">Home</a></li>
+			<li><a th:href="@{/crime-mapping/about}">About Us</a></li>
+			<li><a th:href="@{/crime-mapping/crime-locations}">Complaint
+					Location</a></li>
+			<li><a th:href="@{/crime-mapping/crime-videos}">Complaint Videos</a></li>
+			<li><a th:href="@{/crime-mapping/crime-investigation}">Under
+					Review</a></li>
+			<li><a th:href="@{/crime-mapping/resolved-crimes}">Resolved
+					Complaints</a></li>
+			<li><a th:href="@{/crime-mapping/police-login}">Logout</a></li>
+		</ul>
+	</nav>
+
+	<h1>Corporate Complaint Details</h1>
+	<h2>Submitted Complaints Record</h2>
+
+	<div class="grid-container">
+		<table>
+			<thead>
+				<tr>
+					<th>Complainant Name</th>
+					<th>Contact no</th>
+					<th>E-mail</th>
+					<th>Date</th>
+					<th>Time</th>
+					<th>Complaint Location</th>
+					<th>Complaint Details</th>
+					<th>Status</th>
+					<th>Action</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:if="${#lists.isEmpty(crimeComplaints)}">
+					<td colspan="9">No complaints found.</td>
+				</tr>
+				<tr th:each="complaint : ${crimeComplaints}">
+					<td th:text="${complaint.name}">Name</td>
+					<td th:text="${complaint.phone}">Phone</td>
+					<td th:text="${complaint.email}">Email</td>
+					<td th:text="${complaint.date}">Date</td>
+					<td th:text="${complaint.time}">Time</td>
+					<td th:text="${complaint.area}">Area</td>
+					<td th:text="${complaint.crimeDetails}">ComplaintDetails</td>
+					<td th:text="${complaint.status}">Status</td>
+					<td class="btn-container">
+						<button class="accept-complaint-btn"
+							th:data-email="${complaint.email}"
+							onclick="acceptComplaint(this)">Accept Complaint</button>
+
+						<button class="reject-complaint-btn"
+							th:data-email="${complaint.email}"
+							onclick="rejectComplaint(this)">Reject Complaint</button>
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+	<script>
+    function acceptComplaint(button) {
+        const email = button.getAttribute('data-email').replace('.', ','); // Firebase doesn't allow dots in keys
+        const firebaseUrl = 'https://public-issue-reporting-6e04c-default-rtdb.firebaseio.com/Complaints';
+		
+        // Get all the details of the complaint from the row where the button was clicked
+        const row = button.closest('tr');
+        const name = row.querySelector('td:nth-child(1)').textContent;
+        const phone = row.querySelector('td:nth-child(2)').textContent;
+        const emailAddr = row.querySelector('td:nth-child(3)').textContent;
+        const date = row.querySelector('td:nth-child(4)').textContent;
+        const time = row.querySelector('td:nth-child(5)').textContent;
+        const area = row.querySelector('td:nth-child(6)').textContent;
+        const crimeDetails = row.querySelector('td:nth-child(7)').textContent;
+        const status = 'Under Investigation'; // Status to be updated
+
+        // Create the object to send to Firebase
+        const complaintData = {
+            name: name,
+            phone: phone,
+            email: emailAddr,
+            date: date,
+            time: time,
+            area: area,
+            crimeDetails: crimeDetails,
+            status: status // New status
+        };
+
+        // Make the update request to Firebase to update all complaint details
+        fetch(`${firebaseUrl}/${email}.json`, {
+            method: 'PATCH',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(complaintData),
+        })
+        .then((response) => {
+            if (response.ok) {
+                alert('Complaint accepted and details updated successfully!');
+
+                // Make a GET request to the Spring Boot backend with email and name
+                const springBootApiUrl = `http://localhost:8080/crime-mapping/accept-complaint-mail?email=${encodeURIComponent(emailAddr)}&name=${encodeURIComponent(name)}`;
+                return fetch(springBootApiUrl);
+            } else {
+                throw new Error('Error while updating Firebase database.');
+            }
+        })
+        .then((response) => {
+            if (response.ok) {
+                alert('Compliant mail successfully send to complainant!');
+            } else {
+                alert('Error while mail notifying to complainant');
+            }
+        })
+        .catch((error) => {
+            console.error('Error:', error);
+            alert('Error while processing the complaint.');
+        });
+    }
+    
+    function rejectComplaint(button) {
+        const emailKey = button.getAttribute('data-email').replace('.', ',');
+        const firebaseUrl = 'https://public-issue-reporting-6e04c-default-rtdb.firebaseio.com/Complaints';
+
+        // Get row data
+        const row = button.closest('tr');
+        const name = row.querySelector('td:nth-child(1)').textContent;
+        const phone = row.querySelector('td:nth-child(2)').textContent;
+        const emailAddr = row.querySelector('td:nth-child(3)').textContent;
+        const date = row.querySelector('td:nth-child(4)').textContent;
+        const time = row.querySelector('td:nth-child(5)').textContent;
+        const area = row.querySelector('td:nth-child(6)').textContent;
+        const crimeDetails = row.querySelector('td:nth-child(7)').textContent;
+
+        // Updated status
+        const complaintData = {
+            name: name,
+            phone: phone,
+            email: emailAddr,
+            date: date,
+            time: time,
+            area: area,
+            crimeDetails: crimeDetails,
+            status: "Rejected"
+        };
+
+        fetch(`${firebaseUrl}/${emailKey}.json`, {
+            method: 'PATCH',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(complaintData),
+        })
+        .then(response => {
+            if (response.ok) {
+                alert('Complaint rejected successfully!');
+
+                // Optional: notify complainant by email
+                const springBootApiUrl =
+                    `http://localhost:8080/crime-mapping/reject-complaint-mail?email=${encodeURIComponent(emailAddr)}&name=${encodeURIComponent(name)}`;
+
+                return fetch(springBootApiUrl);
+            } else {
+                throw new Error('Firebase update failed');
+            }
+        })
+        .then(response => {
+            if (response && response.ok) {
+                alert('Rejection mail sent successfully!');
+              }
+        })
+        .catch(error => {
+            console.error(error);
+            alert('Error while rejecting the complaint.');
+        });
+    }
+</script>
+</body>
+</html>

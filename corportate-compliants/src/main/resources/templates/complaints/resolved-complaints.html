@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ResolvedComplaintDetails</title>
+<link rel="stylesheet" th:href="@{/css/reset.css}">
+<link rel="stylesheet"
+	th:href="@{/css/complaints/resolved-complaints.css}">
+</head>
+<body>
+	<nav>
+		<ul>
+			<li><a th:href="@{/}">Home</a></li>
+			<li><a th:href="@{/crime-mapping/about}">About Us</a></li>
+			<li><a th:href="@{/crime-mapping/crime-locations}">Complaint
+					Location</a></li>
+			<li><a th:href="@{/crime-mapping/crime-videos}">Complaint Videos</a></li>
+			<li><a th:href="@{/crime-mapping/crime-complaints}">File a Complaint</a></li>
+			<li><a th:href="@{/crime-mapping/resolved-crimes}">Resolved
+					Complaints</a></li>
+			<li><a th:href="@{/crime-mapping/police-login}">Logout</a></li>
+		</ul>
+	</nav>
+
+	<h1>Resolved Complaint Details</h1>
+	<h2>Complaints Closed Record</h2>
+
+	<div class="grid-container">
+		<table>
+			<thead>
+				<tr>
+					<th>Complainant Name</th>
+					<th>Contact no</th>
+					<th>E-mail</th>
+					<th>Date</th>
+					<th>Time</th>
+					<th>Complaint Location</th>
+					<th>Complaint Details</th>
+					<th>Status</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:if="${#lists.isEmpty(complaintClosed)}">
+					<td colspan="9">No closed complaints</td>
+				</tr>
+				<tr th:each="complaint : ${complaintClosed}">
+					<td th:text="${complaint.name}">Name</td>
+					<td th:text="${complaint.phone}">Phone</td>
+					<td th:text="${complaint.email}">Email</td>
+					<td th:text="${complaint.date}">Date</td>
+					<td th:text="${complaint.time}">Time</td>
+					<td th:text="${complaint.area}">Area</td>
+					<td th:text="${complaint.crimeDetails}">ComplaintDetails</td>
+					<td th:text="${complaint.status}">Status</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</body>
+</html>
+

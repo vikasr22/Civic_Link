@@ -1,0 +1,123 @@
+/* General Layout */
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background: linear-gradient(135deg, #1f1c2c, #928dab);
+	color: #ffffff;
+	min-height: 100vh;
+}
+
+/* Navigation */
+nav {
+	background: rgba(0, 0, 0, 0.6);
+	padding: 12px 0;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+nav ul li a {
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: 600;
+	padding: 8px 12px;
+	transition: background 0.3s ease;
+}
+
+nav ul li a:hover {
+	background: rgba(255, 255, 255, 0.2);
+	border-radius: 5px;
+}
+
+/* Header Title */
+.header-title {
+	text-align: center;
+	margin: 40px 0 20px;
+	font-size: 36px;
+	letter-spacing: 1px;
+}
+
+/* Glass Effect */
+.glass-effect {
+	background: rgba(255, 255, 255, 0.15);
+	backdrop-filter: blur(10px);
+	border-radius: 12px;
+	padding: 25px;
+	margin: 20px auto;
+	width: 85%;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Section Headings */
+section h2 {
+	margin-bottom: 15px;
+	color: #ffdd57;
+}
+
+/* Lists */
+section ul {
+	margin-left: 20px;
+}
+
+section ul li {
+	margin-bottom: 8px;
+	line-height: 1.6;
+}
+
+/* Footer */
+footer {
+	background: rgba(0, 0, 0, 0.7);
+	padding: 25px;
+	margin-top: 40px;
+}
+
+footer h3 {
+	text-align: center;
+	margin-bottom: 15px;
+}
+
+.footer-left,
+.footer-right {
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center items vertically in each section */
+    flex: 1; /* Allow sections to grow equally */
+}
+
+.footer-left {
+    align-items: flex-start; /* Align email and phone to the start */
+}
+
+.footer-right {
+    align-items: flex-end; /* Align address and copyright to the end */
+}
+
+footer ul {
+	list-style: none;
+}
+
+footer ul li {
+	margin-bottom: 8px;
+}
+
+footer a {
+	color: #ffdd57;
+	text-decoration: none;
+}
+
+footer a:hover {
+	text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.footer-left,
+	.footer-right {
+		width: 100%;
+		text-align: center;
+	}
+}
